@@ -20,7 +20,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
   <script type="application/ld+json">
@@ -46,6 +46,14 @@
         <a href="#stories">Stories</a>
         <a href="#gear">Gear</a>
         <a href="#city">City Guide</a>
+        <div class="site-search">
+          <form class="search-form" role="search">
+            <label class="visually-hidden" for="site-search-input">Search HS Scoots</label>
+            <input id="site-search-input" type="search" placeholder="Search scooters, gear..." autocomplete="off">
+            <button type="submit" aria-label="Search">→</button>
+          </form>
+          <div class="search-results" id="search-results" role="status" aria-live="polite" hidden></div>
+        </div>
         <button class="nav-cta install-button" type="button" hidden>Install app <span>↓</span></button>
         <a href="#newsletter" class="nav-cta">Get the weekly <span>↗</span></a>
       </div>
@@ -60,7 +68,7 @@
         <p class="dek">Reviews, routes and real stories from the electric scooter world.</p>
         <a class="text-link" href="#stories">Explore the latest <span>→</span></a>
       </div>
-      <div class="hero-image">
+      <div class="hero-image" id="pandemonium">
         <h2 class="deck-title">Pandemonium V2</h2>
         <div class="hero-decks">
           <img src="deck-1.jpeg" alt="Black scooter deck">
@@ -103,12 +111,12 @@
         <img src="indoor-scooter.jpeg" alt="Blue and aqua indoor scooter">
       </div>
       <p class="indoor-copy">Indoor scooters are for trampolines, but you can also practise tricks at home.</p>
-      <figure class="gear-item">
+      <figure class="gear-item" id="allen-key">
         <p class="eyebrow"><span></span> Gear</p>
         <img src="allen-key.jpeg" alt="Black T-handle Allen key scooter tool">
         <figcaption>Allen key</figcaption>
       </figure>
-      <figure class="gear-item gear-pads">
+      <figure class="gear-item gear-pads" id="killer-pads">
         <div class="pad-images">
           <img src="killer-pads-soft.jpeg" alt="Black soft-shell Killer Pads">
           <img src="killer-pads-hard.jpeg" alt="Black hard-shell Killer Pads">
@@ -152,6 +160,6 @@
     <div class="socials"><a href="#">Instagram</a><a href="#">YouTube</a><a href="https://www.tiktok.com/@hs_serega_016" target="_blank" rel="noopener noreferrer">TikTok</a></div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>
