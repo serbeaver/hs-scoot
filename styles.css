@@ -253,7 +253,7 @@ a { color: inherit; text-decoration: none; }
 .wheel-spotlight > .eyebrow { justify-content: center; }
 .wheel-spotlight figure { margin: 28px auto 0; }
 .wheel-spotlight img {
-  width: min(100%, 340px);
+  width: min(100%, 240px);
   aspect-ratio: 1;
   display: block;
   margin: 0 auto;
