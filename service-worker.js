@@ -1,8 +1,8 @@
-const CACHE_NAME = "hs-scoots-v9";
+const CACHE_NAME = "hs-scoots-v10";
 const APP_FILES = [
   "./",
   "./index.html",
-  "./styles.css?v=8",
+  "./styles.css?v=9",
   "./script.js",
   "./manifest.webmanifest",
   "./favicon.svg",
@@ -13,6 +13,8 @@ const APP_FILES = [
   "./deck-2.jpeg",
   "./indoor-scooter.jpeg",
   "./allen-key.jpeg",
+  "./killer-pads-soft.jpeg",
+  "./killer-pads-hard.jpeg",
   "./atlas-wheel.webp",
   "./atlas-wheel-color.webp",
   "./hero-scooter.svg",
