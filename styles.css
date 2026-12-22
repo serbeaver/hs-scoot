@@ -276,6 +276,25 @@ a { color: inherit; text-decoration: none; }
   font-size: 20px;
   line-height: 1.45;
 }
+.gear-item {
+  width: min(100%, 240px);
+  margin: 38px auto 0;
+  text-align: center;
+}
+.gear-item img {
+  width: 100%;
+  aspect-ratio: 1;
+  display: block;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.gear-item figcaption {
+  margin-top: 12px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
 .wheel-spotlight {
   max-width: 1440px;
   margin: 0 auto;
