@@ -221,6 +221,15 @@ a { color: inherit; text-decoration: none; }
   font-size: clamp(18px, 2.2vw, 28px);
   line-height: 1.5;
 }
+.history-link {
+  display: block;
+  width: fit-content;
+  max-width: 1050px;
+  margin: 18px auto 0;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .text-link span { margin-left: 45px; font-size: 18px; }
 .hero-image {
   position: relative;
