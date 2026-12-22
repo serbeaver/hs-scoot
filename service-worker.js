@@ -1,4 +1,4 @@
-const CACHE_NAME = "hs-scoots-v3";
+const CACHE_NAME = "hs-scoots-v4";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -12,6 +12,7 @@ const APP_FILES = [
   "./deck-1.jpeg",
   "./deck-2.jpeg",
   "./indoor-scooter.jpeg",
+  "./atlas-wheel.webp",
   "./hero-scooter.svg",
   "./commute.svg",
   "./fold.svg",
