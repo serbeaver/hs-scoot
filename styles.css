@@ -281,6 +281,10 @@ a { color: inherit; text-decoration: none; }
   margin: 38px auto 0;
   text-align: center;
 }
+.gear-item > .eyebrow {
+  justify-content: center;
+  margin-bottom: 12px;
+}
 .gear-item img {
   width: 100%;
   aspect-ratio: 1;

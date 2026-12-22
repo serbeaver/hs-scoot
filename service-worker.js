@@ -1,8 +1,8 @@
-const CACHE_NAME = "hs-scoots-v8";
+const CACHE_NAME = "hs-scoots-v9";
 const APP_FILES = [
   "./",
   "./index.html",
-  "./styles.css?v=7",
+  "./styles.css?v=8",
   "./script.js",
   "./manifest.webmanifest",
   "./favicon.svg",
