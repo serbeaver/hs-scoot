@@ -738,4 +738,192 @@ footer p { text-align: center; font-size: 12px; }
   .side-card .card-image { height: 220px; }
   .quote p { font-size: 31px; }
   .socials { gap: 12px; }
+}/* HS SCOOT — DARK LIME REDESIGN */
+:root {
+  --ink: #f5f5f0;
+  --paper: #10110f;
+  --acid: #c8ff00;
+  --line: #30332b;
+}
+
+html {
+  background: #10110f;
+}
+
+body {
+  background: #10110f !important;
+  color: #f5f5f0 !important;
+}
+
+.nav-wrap {
+  background: rgba(16,17,15,.94) !important;
+  border-color: #30332b !important;
+  backdrop-filter: blur(16px);
+}
+
+.nav {
+  padding: 0 5%;
+}
+
+.brand {
+  color: #f5f5f0 !important;
+}
+
+.brand-mark {
+  border-color: #c8ff00 !important;
+}
+
+.brand-mark span:first-child {
+  background: #c8ff00 !important;
+}
+
+.nav-links {
+  color: #f5f5f0 !important;
+}
+
+.nav-cta,
+button,
+.signup button {
+  background: #c8ff00 !important;
+  color: #10110f !important;
+  border: none !important;
+  border-radius: 4px !important;
+  font-weight: 800 !important;
+  transition: .25s ease;
+}
+
+.nav-cta:hover,
+button:hover {
+  transform: translateY(-3px);
+}
+
+.hero {
+  background: #10110f !important;
+  color: #f5f5f0 !important;
+}
+
+.hero h1 {
+  font-weight: 900 !important;
+  letter-spacing: -4px !important;
+  text-transform: uppercase;
+}
+
+.hero h1 span {
+  color: #c8ff00 !important;
+}
+
+.hero-copy p {
+  color: #aaa !important;
+}
+
+.hero-image {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.hero-decks {
+  background: #c8ff00 !important;
+  color: #10110f !important;
+  border-radius: 4px;
+  font-weight: 800;
+}
+
+.ticker {
+  background: #c8ff00 !important;
+  color: #10110f !important;
+  font-weight: 900;
+}
+
+.stories,
+.featured,
+section {
+  background-color: #10110f;
+  color: #f5f5f0;
+}
+
+.section-heading {
+  border-color: #30332b !important;
+}
+
+.section-heading h2 {
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.circle-link {
+  background: #c8ff00 !important;
+  color: #10110f !important;
+  border: none !important;
+}
+
+.featured-card,
+.side-card {
+  background: #191b17 !important;
+  border: 1px solid #30332b !important;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: .3s ease;
+}
+
+.featured-card:hover,
+.side-card:hover {
+  transform: translateY(-6px);
+  border-color: #c8ff00 !important;
+}
+
+.featured-card h3,
+.side-card h3 {
+  color: #f5f5f0 !important;
+}
+
+.quote {
+  background: #c8ff00 !important;
+  color: #10110f !important;
+  border-radius: 8px;
+}
+
+.quote p {
+  font-weight: 900;
+}
+
+.newsletter {
+  background: #191b17 !important;
+  border-color: #30332b !important;
+  border-radius: 8px;
+}
+
+.signup {
+  color: #f5f5f0 !important;
+}
+
+input {
+  background: #10110f !important;
+  color: white !important;
+  border: 1px solid #555 !important;
+}
+
+footer {
+  background: #090a09 !important;
+  color: #f5f5f0 !important;
+  border-color: #30332b !important;
+}
+
+footer a:hover {
+  color: #c8ff00 !important;
+}
+
+@media (max-width: 540px) {
+  .hero h1 {
+    letter-spacing: -3px !important;
+  }
+
+  .section-heading h2 {
+    font-size: 34px !important;
+  }
+
+  .featured-card,
+  .side-card {
+    border-radius: 6px;
+  }
 }
